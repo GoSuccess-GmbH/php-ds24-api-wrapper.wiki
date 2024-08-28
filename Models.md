@@ -1,6 +1,6 @@
 ## Affiliate
 
-### Affiliation
+### [Affiliation](../../blob/main/src/Models/Affiliate/Affiliation.php)
 
 | Property | Type | Default value |
 | :--- | :--- | :--- |
@@ -16,7 +16,7 @@
 | `approval_status` | ApprovalStatus\|null | null |
 | `approval_status_msg` | string\|null | null |
 
-### Commission
+### [Commission](../../blob/main/src/Models/Affiliate/Commission.php)
 
 | Property | Type | Default value |
 | :--- | :--- | :--- |
@@ -24,7 +24,7 @@
 | `affiliate_id` | int\|null | null |
 | `affiliate_name` | string\|null | null |
 
-### CommissionUpdateRequest
+### [CommissionUpdateRequest](../../blob/main/src/Models/Affiliate/CommissionUpdateRequest.php)
 
 | Property | Type | Default value |
 | :--- | :--- | :--- |
@@ -35,7 +35,7 @@
 | `commission_currency` | string\|null | null |
 | `approval_status` | ApprovalStatus\|null | null |
 
-### CommissionUpdateResponse
+### [CommissionUpdateResponse](../../blob/main/src/Models/Affiliate/CommissionUpdateResponse.php)
 
 | Property | Type | Default value |
 | :--- | :--- | :--- |
